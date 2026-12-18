@@ -1,0 +1,1094 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学生macbook_学生macbook选购指南_校园MacBook使用指南</title>
+<meta name="description" content="为学生而写的MacBook选购与使用指南，涵盖机型对比、教育优惠、续航学习场景、配件搭配与校园实用技巧，帮助在校学生选到合适的苹果笔记本电脑。">
+<meta name="keywords" content="学生macbook,学生macbook选购指南,校园MacBook,教育优惠,苹果笔记本电脑">
+<meta name="author" content="校园轻学科技">
+<link rel="canonical" href="https://www.xiaoyuan-macbook.example/">
+<meta property="og:title" content="学生macbook_学生macbook选购指南_校园MacBook使用指南">
+<meta property="og:description" content="为学生而写的MacBook选购与使用指南，机型对比、教育优惠、续航与学习场景全覆盖。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-deep:#1f3f5e;
+  --brand-light:#5b8fc4;
+  --accent:#e08a3c;
+  --accent-soft:#f7e2cc;
+  --ink:#1d2632;
+  --ink-soft:#465468;
+  --line:#dde5ee;
+  --bg:#f3f7fb;
+  --card:#ffffff;
+  --mint:#3d8f7a;
+  --shadow:0 10px 30px rgba(31,63,94,.10);
+  --shadow-sm:0 4px 14px rgba(31,63,94,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+section{scroll-margin-top:80px}
+
+/* 顶部提示条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#eaf2fa;font-size:.85rem;padding:8px 0;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;align-items:center;text-align:center}
+.topbar strong{color:#ffd9a8;font-weight:600}
+
+/* 导航 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;padding:12px 0;
+}
+.logo{
+  display:flex;align-items:center;gap:10px;
+  font-size:1.18rem;font-weight:800;color:var(--brand-deep);
+  letter-spacing:.5px;
+}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  box-shadow:var(--shadow-sm);
+}
+.nav-links{display:flex;gap:4px;align-items:center;list-style:none}
+.nav-links a{
+  display:inline-block;padding:8px 13px;border-radius:10px;
+  color:var(--ink-soft);font-size:.93rem;font-weight:600;transition:.22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  background:var(--accent-soft);color:var(--brand-deep);outline:none;
+}
+.burger{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;width:44px;height:44px;cursor:pointer;
+  flex-direction:column;justify-content:center;align-items:center;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 12%,rgba(91,143,196,.22),transparent 55%),
+    radial-gradient(circle at 10% 88%,rgba(224,138,60,.16),transparent 50%),
+    linear-gradient(160deg,#eaf2fa 0%,#f7fafd 60%,#eef5fb 100%);
+  padding:clamp(48px,7vw,86px) 0 clamp(40px,6vw,72px);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:center;
+}
+.eyebrow{
+  display:inline-block;background:#fff;border:1px solid var(--line);
+  color:var(--brand);font-size:.8rem;font-weight:700;letter-spacing:1px;
+  padding:5px 14px;border-radius:999px;margin-bottom:18px;box-shadow:var(--shadow-sm);
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.85rem);
+  line-height:1.32;color:var(--brand-deep);font-weight:800;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{
+  margin:18px 0 26px;color:var(--ink-soft);font-size:clamp(.95rem,1.6vw,1.06rem);max-width:56ch;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.btn{
+  display:inline-block;padding:12px 24px;border-radius:12px;font-weight:700;font-size:.95rem;
+  transition:.22s;border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,93,138,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;transform:translateY(-2px);outline:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);box-shadow:var(--shadow-sm)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand-light);color:var(--brand);transform:translateY(-2px);outline:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:14px 34px;list-style:none}
+.hero-stats li strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats li span{font-size:.83rem;color:var(--ink-soft)}
+.hero-figure{
+  background:#fff;border-radius:22px;padding:16px;box-shadow:var(--shadow);
+  border:1px solid var(--line);transform:rotate(-1deg);
+}
+.hero-figure img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.8rem;color:var(--ink-soft);text-align:center;padding-top:10px}
+
+/* 通用板块标题 */
+.sec{padding:clamp(46px,6vw,78px) 0}
+.sec-head{max-width:760px;margin:0 auto clamp(26px,4vw,44px);text-align:center}
+.sec-head .tag{
+  color:var(--accent);font-size:.8rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;
+}
+.sec-head h2{
+  font-size:clamp(1.4rem,3vw,2.05rem);color:var(--brand-deep);margin:8px 0 12px;line-height:1.4;
+}
+.sec-head p{color:var(--ink-soft);font-size:.98rem}
+
+/* 卡片通用 */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);transition:.25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d9ea}
+
+/* 机型对比 */
+.models{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.model-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
+}
+.model{padding:24px;display:flex;flex-direction:column}
+.model .badge{
+  align-self:flex-start;font-size:.74rem;font-weight:800;letter-spacing:1px;
+  color:var(--brand);background:#eaf2fa;border-radius:999px;padding:4px 12px;margin-bottom:14px;
+}
+.model .badge.hot{color:#8a4d10;background:var(--accent-soft)}
+.model h3{font-size:1.15rem;color:var(--brand-deep);margin-bottom:8px}
+.model .price{font-size:1.3rem;font-weight:800;color:var(--accent);margin-bottom:12px}
+.model .price small{font-size:.76rem;color:var(--ink-soft);font-weight:500}
+.model ul{list-style:none;margin:0 0 18px;font-size:.92rem;color:var(--ink-soft)}
+.model ul li{padding:6px 0 6px 22px;position:relative;border-top:1px dashed var(--line)}
+.model ul li:first-child{border-top:none}
+.model ul li::before{
+  content:"";position:absolute;left:2px;top:14px;width:8px;height:8px;border-radius:50%;
+  background:var(--brand-light);
+}
+.model .verdict{
+  margin-top:auto;font-size:.86rem;background:var(--bg);border-radius:10px;padding:10px 12px;color:var(--ink-soft);
+}
+
+/* 教育优惠 & 预算 */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,52px);align-items:center}
+.split figure{background:#fff;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.35rem,2.8vw,1.95rem);color:var(--brand-deep);margin-bottom:14px}
+.split p{color:var(--ink-soft);margin-bottom:14px}
+.tips{list-style:none;margin:18px 0 24px}
+.tips li{
+  padding:10px 0 10px 34px;position:relative;font-size:.95rem;color:var(--ink-soft);border-bottom:1px dashed var(--line);
+}
+.tips li::before{
+  content:"✓";position:absolute;left:0;top:9px;width:22px;height:22px;border-radius:50%;
+  background:var(--mint);color:#fff;font-size:.75rem;display:grid;place-items:center;font-weight:700;
+}
+.tips li strong{color:var(--brand-deep)}
+
+/* 学习场景 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:28px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:8px 18px;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+  font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--brand-light);outline-offset:2px}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,93,138,.24)}
+.scene-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.scene{padding:22px;display:flex;flex-direction:column}
+.scene .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:#eaf2fa;color:var(--brand);font-weight:800;font-size:1rem;margin-bottom:14px;
+}
+.scene h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:8px}
+.scene p{font-size:.9rem;color:var(--ink-soft)}
+.scene .meta{margin-top:14px;font-size:.8rem;color:var(--brand-light);font-weight:700}
+.scene[hidden]{display:none}
+
+/* 配件清单 */
+.gear{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.gear-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.gear-item{padding:20px;text-align:left}
+.gear-item .dot{
+  width:10px;height:10px;border-radius:50%;background:var(--accent);margin-bottom:12px;
+}
+.gear-item h3{font-size:.98rem;color:var(--brand-deep);margin-bottom:6px}
+.gear-item p{font-size:.86rem;color:var(--ink-soft)}
+.gear-item .pick{margin-top:10px;font-size:.8rem;color:var(--mint);font-weight:700}
+
+/* 资讯 */
+.news-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:22px}
+.news-main{padding:26px;display:flex;flex-direction:column}
+.news-main img{aspect-ratio:16/9;object-fit:cover;width:100%;border-radius:12px;margin-bottom:16px}
+.news-main h3{font-size:1.2rem;color:var(--brand-deep);margin-bottom:10px}
+.news-main p{color:var(--ink-soft);font-size:.94rem}
+.news-list{display:flex;flex-direction:column;gap:14px}
+.news-item{padding:18px 20px;display:block}
+.news-item time{font-size:.78rem;color:var(--brand-light);font-weight:700;letter-spacing:.5px}
+.news-item h4{font-size:.99rem;color:var(--brand-deep);margin:4px 0 4px}
+.news-item p{font-size:.86rem;color:var(--ink-soft)}
+.news-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.act{
+  display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;
+  padding:8px 15px;border-radius:999px;cursor:pointer;font-family:inherit;font-size:.87rem;
+  color:var(--ink-soft);font-weight:600;transition:.2s;
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand)}
+.act:focus-visible{outline:2px solid var(--brand-light);outline-offset:2px}
+.act.liked{background:#fdeee2;border-color:var(--accent);color:#a95c14}
+.act.saved{background:#e8f4f0;border-color:var(--mint);color:var(--mint)}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:18px 52px 18px 20px;font-size:.99rem;font-weight:700;color:var(--brand-deep);position:relative;
+  transition:.2s;
+}
+.faq-q:hover{background:#f7fafd}
+.faq-q:focus-visible{outline:2px solid var(--brand-light);outline-offset:-2px}
+.faq-q::after{
+  content:"＋";position:absolute;right:20px;top:50%;transform:translateY(-50%);
+  color:var(--brand-light);font-weight:700;font-size:1.05rem;transition:.25s;
+}
+.faq-item.open .faq-q::after{content:"－";color:var(--accent)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 20px 18px;font-size:.92rem;color:var(--ink-soft)}
+
+/* 互动/评论 */
+.interact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.panel{padding:26px}
+.panel h3{font-size:1.08rem;color:var(--brand-deep);margin-bottom:6px}
+.panel .hint{font-size:.84rem;color:var(--ink-soft);margin-bottom:16px}
+.search-row{display:flex;gap:10px;flex-wrap:wrap}
+.search-row input{
+  flex:1 1 180px;min-width:0;padding:12px 15px;border-radius:12px;border:1px solid var(--line);
+  font-family:inherit;font-size:.93rem;color:var(--ink);background:var(--bg);
+}
+.search-row input:focus{outline:2px solid var(--brand-light);outline-offset:1px;background:#fff}
+.search-row button{flex:0 0 auto}
+.search-result{margin-top:14px;font-size:.9rem;color:var(--brand-deep);font-weight:700;min-height:1.4em}
+.search-result.empty{color:#b4451f}
+.author-list{list-style:none;display:flex;flex-direction:column;gap:10px}
+.author-list li{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;background:var(--bg);cursor:pointer;transition:.2s}
+.author-list li:hover{background:#eaf2fa}
+.avatar{
+  width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--brand-light),var(--brand));
+  color:#fff;display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:0 0 auto;
+}
+.author-list .nm{font-size:.92rem;font-weight:700;color:var(--brand-deep)}
+.author-list .ro{font-size:.78rem;color:var(--ink-soft)}
+.comment-box textarea{
+  width:100%;min-height:86px;resize:vertical;padding:12px 14px;border-radius:12px;
+  border:1px solid var(--line);font-family:inherit;font-size:.92rem;background:var(--bg);color:var(--ink);
+}
+.comment-box textarea:focus{outline:2px solid var(--brand-light);outline-offset:1px;background:#fff}
+.comment-box .row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap}
+.comment-box .count{font-size:.8rem;color:var(--ink-soft)}
+
+/* 弹窗 & Toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,32,48,.48);display:none;z-index:100;
+  align-items:center;justify-content:center;padding:20px;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:26px;position:relative;
+  box-shadow:0 24px 60px rgba(15,30,48,.3);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:.4}to{transform:scale(1);opacity:1}}
+.modal h3{color:var(--brand-deep);margin-bottom:10px;font-size:1.12rem}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin-bottom:16px}
+.modal .close{
+  position:absolute;right:14px;top:12px;background:none;border:none;font-size:1.3rem;cursor:pointer;
+  color:var(--ink-soft);width:34px;height:34px;border-radius:8px;line-height:1;
+}
+.modal .close:hover{background:var(--bg);color:var(--accent)}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:11px 22px;border-radius:999px;
+  font-size:.89rem;z-index:120;opacity:0;pointer-events:none;transition:.28s;box-shadow:0 12px 30px rgba(15,30,48,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));color:#fff;
+  border-radius:22px;padding:clamp(30px,5vw,52px);text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{font-size:clamp(1.3rem,3vw,1.9rem);margin-bottom:12px}
+.cta p{opacity:.9;max-width:60ch;margin:0 auto 22px;font-size:.95rem}
+.cta .btn-primary{background:var(--accent);box-shadow:0 8px 22px rgba(224,138,60,.4)}
+.cta .btn-primary:hover{background:#c9762c}
+
+/* 页脚 */
+footer.site{
+  background:#16283b;color:#adc0d3;padding:clamp(38px,5vw,58px) 0 24px;margin-top:0;font-size:.9rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:26px;margin-bottom:30px}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:12px}
+footer.site ul{list-style:none}
+footer.site li{padding:4px 0}
+footer.site a{color:#adc0d3}
+footer.site a:hover{color:#ffd9a8}
+.foot-bottom{border-top:1px solid #2a4056;padding-top:18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.82rem}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  .hero-figure{max-width:560px;transform:none;margin:0 auto}
+  .model-grid{grid-template-columns:1fr 1fr}
+  .scene-grid{grid-template-columns:1fr 1fr}
+  .gear-grid{grid-template-columns:1fr 1fr}
+  .news-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:stretch;gap:0;padding:8px 16px 16px;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px;border-radius:10px}
+  .split{grid-template-columns:1fr}
+  .split figure{order:-1}
+  .model-grid{grid-template-columns:1fr}
+  .scene-grid{grid-template-columns:1fr}
+  .gear-grid{grid-template-columns:1fr}
+  .interact-grid{grid-template-columns:1fr}
+  .hero-stats{gap:12px 24px}
+  .sec{padding:42px 0}
+}
+@media (max-width:480px){
+  .foot-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+  .topbar .wrap{font-size:.78rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>2026 校园数码观察</strong>｜学生macbook选购与使用专题持续更新</span>
+    <span>教育优惠与以旧换新建议 · 更新时间 2026/12/03</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="学生macbook 品牌首页">
+      <span class="mark" aria-hidden="true">学</span>
+      学生macbook
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#models">机型对比</a></li>
+        <li><a href="#budget">教育优惠</a></li>
+        <li><a href="#scenes">学习场景</a></li>
+        <li><a href="#gear">配件清单</a></li>
+        <li><a href="#news">校园资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#interact">互动社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">为学生而写的 MacBook 指南</span>
+        <h1 id="heroTitle">学生macbook怎么选，<em>一台陪你走完四年校园</em>的轻薄本</h1>
+        <p class="lead">从课堂笔记、论文写作到设计作业与社团影音剪辑，学生macbook的核心价值在于稳定、轻便和长续航。我们按预算区间、专业方向与真实校园场景，把选购、教育优惠、配件与使用技巧整理成一份可落地的指南。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#models">查看机型对比</a>
+          <a class="btn btn-ghost" href="#budget">了解教育优惠</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>18h</strong><span>典型续航表现</span></li>
+          <li><strong>1.24kg</strong><span>轻装通勤重量</span></li>
+          <li><strong>3 类</strong><span>适合专业的选型</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80" alt="学生在图书馆使用学生macbook记录课堂笔记与论文资料" loading="eager" width="900" height="675">
+        <figcaption>图书馆、自习室与宿舍，是学生macbook最常见的工作台</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 机型对比 -->
+  <section class="sec models" id="models" aria-labelledby="modelsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Model Compare</span>
+        <h2 id="modelsTitle">三条主流路线：学生macbook机型对比</h2>
+        <p>不同专业对性能的诉求差异很大。文科与商科偏好便携与续航，设计与影视方向更在意屏幕素质和芯片性能，而工科同学还需要考虑虚拟机与专业软件的兼容性。</p>
+      </div>
+      <div class="model-grid">
+        <article class="model card">
+          <span class="badge">轻学首选</span>
+          <h3>13 英寸轻薄款</h3>
+          <p class="price">约 6,999 元起 <small>教育优惠参考</small></p>
+          <ul>
+            <li>适合文科、商科、法学与语言类专业</li>
+            <li>重量约 1.24 公斤，双肩包全天无压</li>
+            <li>续航可覆盖一整天的课程与自习</li>
+            <li>无风扇设计，图书馆内安静不打扰</li>
+          </ul>
+          <p class="verdict">点评：预算有限但追求轻便与续航的同学，这是学生macbook里性价比最稳的一档。</p>
+        </article>
+        <article class="model card">
+          <span class="badge hot">均衡主力</span>
+          <h3>14 英寸进阶款</h3>
+          <p class="price">约 10,499 元起 <small>教育优惠参考</small></p>
+          <ul>
+            <li>适合设计、传媒、建筑与计算机方向</li>
+            <li>高刷屏幕，修图与剪辑预览更顺滑</li>
+            <li>接口更丰富，外接显示器与读卡器方便</li>
+            <li>性能释放稳定，长时间渲染不易降频</li>
+          </ul>
+          <p class="verdict">点评：一台机器覆盖四年作业与毕业设计，是多数学生macbook用户的均衡答案。</p>
+        </article>
+        <article class="model card">
+          <span class="badge">创作旗舰</span>
+          <h3>16 英寸性能款</h3>
+          <p class="price">约 15,999 元起 <small>教育优惠参考</small></p>
+          <ul>
+            <li>适合影视后期、三维建模与音乐制作</li>
+            <li>大屏多窗口，剪辑时间线一目了然</li>
+            <li>扬声器与散热规格更高，外放效果好</li>
+            <li>重量与体积偏大，更适合宿舍固定使用</li>
+          </ul>
+          <p class="verdict">点评：确有重负载创作需求时再考虑，否则日常上课携带会略显负担。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 教育优惠 -->
+  <section class="sec" id="budget" aria-labelledby="budgetTitle">
+    <div class="wrap split">
+      <div>
+        <h2 id="budgetTitle">学生macbook教育优惠与预算分配建议</h2>
+        <p>校园采购最容易被忽略的是“总成本”。除了机器本身，学生macbook还需要考虑保护壳、扩展坞、外接存储与软件订阅。把预算拆成三段，往往比盲目上高配更划算。</p>
+        <ul class="tips">
+          <li><strong>机身预算占七成：</strong>优先保证内存与存储够用，芯片可按专业需求上浮一档。</li>
+          <li><strong>配件预算占两成：</strong>扩展坞、内胆包、键盘膜与移动固态是高频使用项。</li>
+          <li><strong>软件预算占一成：</strong>正版办公套件、云盘与专业软件学生版，长期看更省心。</li>
+          <li><strong>善用教育优惠：</strong>每学年开学季的校园活动通常包含耳机或配件赠送，值得提前关注。</li>
+          <li><strong>以旧换新与分期：</strong>旧设备折抵可降低首付压力，但需确认保修与验机渠道正规。</li>
+        </ul>
+        <a class="btn btn-primary" href="#interact">领取选购清单</a>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=900&q=80" alt="学生macbook与预算规划笔记本、计算器同框，规划教育优惠与配件开销" loading="lazy" width="900" height="619">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 学习场景 + 筛选 -->
+  <section class="sec" id="scenes" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Campus Scenes</span>
+        <h2 id="scenesTitle">学生macbook在校园里的六种真实用法</h2>
+        <p>点击下方标签筛选场景，看看你的专业方向更接近哪一类使用强度。</p>
+      </div>
+      <div class="filters" role="group" aria-label="学习场景筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部场景</button>
+        <button class="chip" data-filter="study" aria-pressed="false">课堂学习</button>
+        <button class="chip" data-filter="create" aria-pressed="false">创作设计</button>
+        <button class="chip" data-filter="code" aria-pressed="false">编程开发</button>
+        <button class="chip" data-filter="life" aria-pressed="false">社团生活</button>
+      </div>
+      <div class="scene-grid" id="sceneGrid">
+        <article class="scene card" data-cat="study">
+          <div class="ico" aria-hidden="true">笔</div>
+          <h3>课堂速记与论文写作</h3>
+          <p>分屏一边放课件一边记笔记，配合聚焦搜索快速找回资料。学生macbook的触控板手势让长文档翻页更顺手，写论文时切换参考文献几乎不用碰鼠标。</p>
+          <span class="meta">推荐：13 英寸轻薄款</span>
+        </article>
+        <article class="scene card" data-cat="create">
+          <div class="ico" aria-hidden="true">绘</div>
+          <h3>平面设计与社团海报</h3>
+          <p>做社团招新海报、课程作业排版时，广色域屏幕能减少返工。学生在宿舍用学生macbook完成图层较多的文件，配合外接显示器效率更高。</p>
+          <span class="meta">推荐：14 英寸进阶款</span>
+        </article>
+        <article class="scene card" data-cat="create">
+          <div class="ico" aria-hidden="true">影</div>
+          <h3>短视频与毕业影像</h3>
+          <p>校园活动记录、毕业纪念视频的剪辑对性能要求明显提升。学生macbook的视频编码单元能明显缩短导出时间，双机位素材也能流畅预览。</p>
+          <span class="meta">推荐：14 或 16 英寸</span>
+        </article>
+        <article class="scene card" data-cat="code">
+          <div class="ico" aria-hidden="true">码</div>
+          <h3>编程与实训项目</h3>
+          <p>计算机课程常需本地运行数据库与容器环境，内存建议一步到位。学生macbook的类 Unix 环境让命令行工具链配置更直接，课程实训更省时间。</p>
+          <span class="meta">推荐：14 英寸，内存上探</span>
+        </article>
+        <article class="scene card" data-cat="study">
+          <div class="ico" aria-hidden="true">研</div>
+          <h3>文献阅读与小组汇报</h3>
+          <p>开组会时快速共享屏幕、批注 PDF、整理会议纪要。学生macbook的接力与通用剪贴板让手机拍下的板书直接粘贴进文档，效率提升明显。</p>
+          <span class="meta">推荐：13 英寸轻薄款</span>
+        </article>
+        <article class="scene card" data-cat="life">
+          <div class="ico" aria-hidden="true">社</div>
+          <h3>社团运营与校园活动</h3>
+          <p>排期表、报名表、活动推文与直播推流，学生macbook都能稳稳应付。轻便机身方便在教室、活动室与操场之间移动，续航撑过一整天活动。</p>
+          <span class="meta">推荐：13 或 14 英寸</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 配件 -->
+  <section class="sec gear" id="gear" aria-labelledby="gearTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Gear List</span>
+        <h2 id="gearTitle">学生macbook配件清单：把钱花在高频处</h2>
+        <p>配件不是越多越好。以下四类是校园使用频率最高的组合，按需搭配即可，避免开学季一次性冲动消费。</p>
+      </div>
+      <div class="gear-grid">
+        <article class="gear-item card">
+          <div class="dot" aria-hidden="true"></div>
+          <h3>多口扩展坞</h3>
+          <p>连接投影仪、U 盘与有线网络，小组汇报必备。</p>
+          <span class="pick">优先选带网口与 HDMI</span>
+        </article>
+        <article class="gear-item card">
+          <div class="dot" aria-hidden="true"></div>
+          <h3>移动固态硬盘</h3>
+          <p>存放素材与课程备份，避免机身存储提前见底。</p>
+          <span class="pick">建议 1TB 起步</span>
+        </article>
+        <article class="gear-item card">
+          <div class="dot" aria-hidden="true"></div>
+          <h3>内胆包与保护壳</h3>
+          <p>宿舍到教室的通勤路上，防磕碰比颜值更重要。</p>
+          <span class="pick">选带缓冲层的款式</span>
+        </article>
+        <article class="gear-item card">
+          <div class="dot" aria-hidden="true"></div>
+          <h3>便携支架</h3>
+          <p>垫高屏幕改善颈椎，长时间写论文更舒服。</p>
+          <span class="pick">折叠款便于收纳</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="sec" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Campus News</span>
+        <h2 id="newsTitle">校园数码资讯与学生macbook使用观察</h2>
+        <p>围绕开学季、考试周与毕业季，整理与学生macbook相关的选择建议与使用心得。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80" alt="学生macbook屏幕上打开的代码编辑器，展示编程开发学习场景" loading="lazy" width="1000" height="562">
+          <h3>开学季怎么选：先定专业，再定配置</h3>
+          <p>每年秋季都是学生macbook采购高峰。经验做法是先看课程表：需要运行虚拟机、三维软件或音视频工程的课程，会直接决定内存下限；而大量阅读与写作的课程，更看重重量与续航。把未来两到三年的课程需求提前列出来，比盯着参数表更有效。另外，宿舍桌面空间有限，外接显示器尺寸建议控制在 27 英寸以内，避免影响同寝室动线。</p>
+          <div class="news-actions">
+            <button class="act" id="likeBtn" aria-pressed="false">♥ <span id="likeCount">128</span> 人觉得有用</button>
+            <button class="act" id="saveBtn" aria-pressed="false">☆ 收藏本篇</button>
+            <button class="act" id="copyBtn">⧉ 复制链接</button>
+            <button class="act" id="shareBtn">↗ 分享提示</button>
+          </div>
+        </article>
+        <div class="news-list">
+          <a class="news-item card" href="#scenes">
+            <time datetime="2026-12-03">2026/12/03</time>
+            <h4>考试周前，把学生macbook的备份流程跑一遍</h4>
+            <p>论文与课件集中提交的阶段，建议用时间机器加云盘双备份，避免意外丢失。</p>
+          </a>
+          <a class="news-item card" href="#budget">
+            <time datetime="2026-11-18">2026/11/18</时间>
+            <h4>教育优惠叠加技巧：先确认资格再下单</h4>
+            <p>在校学生与准新生身份核验方式不同，提前准备学信网或录取材料可以少走弯路。</p>
+          </a>
+          <a class="news-item card" href="#gear">
+            <time datetime="2026-10-29">2026/10/29</time>
+            <h4>宿舍桌面改造：从一块便携支架开始</h4>
+            <p>把学生macbook垫高到视线高度，再配一把外接键盘，久坐写作业的疲劳感明显下降。</p>
+          </a>
+          <a class="news-item card" href="#faq">
+            <time datetime="2026-09-15">2026/09/15</time>
+            <h4>新生问答：学生macbook需要上到 16GB 内存吗</h4>
+            <p>取决于是否同时开虚拟机与大型软件，多数文科专业 8GB 仍可应付，创作类建议上探。</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">学生macbook常见问题</h2>
+        <p>把新生与家长问得最多的问题集中回答，点击问题展开细节。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">学生macbook一般用几年比较合适？</button>
+          <div class="faq-a"><p>按四年本科学制规划最稳妥。多数学生macbook在正常使用与定期系统更新下，可以覆盖完整的学习周期；如果专业软件更新较重，建议在第三年评估是否需要以旧换新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">预算有限，优先加内存还是加存储？</button>
+          <div class="faq-a"><p>优先内存。学生macbook的内存后期无法升级，而存储可以通过移动固态硬盘与云盘扩展。经常多开浏览器标签、同时运行设计软件的同学，内存上探会更耐用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">教育优惠需要准备哪些材料？</button>
+          <div class="faq-a"><p>通常需要在校学生身份证明或录取通知，线上核验一般通过学信网信息。建议在下单前确认资格有效期，并留意开学季是否附带配件赠送活动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">工科专业能直接用学生macbook吗？</button>
+          <div class="faq-a"><p>多数课程可以，但部分专业软件仅支持特定平台。建议先向学长学姐确认课程所需软件，必要时通过虚拟机或实验室机房补齐，再决定是否作为唯一主力设备。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样延长学生macbook的电池寿命？</button>
+          <div class="faq-a"><p>避免长期满电插电使用，开启优化充电功能；宿舍温度较高时注意散热，不要在床上堵住出风口。日常把电量维持在 20% 至 80% 区间，对循环寿命更友好。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动 -->
+  <section class="sec" id="interact" aria-labelledby="interactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Community</span>
+        <h2 id="interactTitle">检索选购笔记与作者互动</h2>
+        <p>输入关键词快速定位站内选购内容，也可以点开作者卡片查看他们的使用心得。</p>
+      </div>
+      <div class="interact-grid">
+        <div class="panel card">
+          <h3>站内检索</h3>
+          <p class="hint">试试输入「续航」「剪辑」「内存」「教育优惠」等词。</p>
+          <form class="search-row" id="searchForm" role="search">
+            <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索学生macbook内容</label>
+            <input id="searchInput" type="search" placeholder="输入关键词，如：续航" autocomplete="off">
+            <button class="btn btn-primary" type="submit">搜索</button>
+          </form>
+          <p class="search-result" id="searchResult" aria-live="polite"></p>
+          <div class="news-actions" style="margin-top:16px">
+            <button class="act" id="toastBtn">✎ 投稿入口</button>
+            <button class="act" id="reportBtn">⚑ 举报反馈</button>
+          </div>
+        </div>
+        <div class="panel card">
+          <h3>校园作者</h3>
+          <p class="hint">点击查看作者信息与他们的学生macbook使用场景。</p>
+          <ul class="author-list" id="authorList">
+            <li data-name="林同学" data-role="新闻传播学院 · 大三" data-tip="用 14 英寸学生macbook完成校园纪录片剪辑，最看重屏幕与续航。">
+              <span class="avatar" aria-hidden="true">林</span>
+              <span><span class="nm">林同学</span><br><span class="ro">新闻传播学院 · 大三</span></span>
+            </li>
+            <li data-name="周同学" data-role="计算机学院 · 研一" data-tip="常年跑容器与数据分析，建议内存一步到位，别在存储上省小钱。">
+              <span class="avatar" aria-hidden="true">周</span>
+              <span><span class="nm">周同学</span><br><span class="ro">计算机学院 · 研一</span></span>
+            </li>
+            <li data-name="苏同学" data-role="视觉传达 · 大二" data-tip="海报与排版作业较多，广色域屏幕让返工次数明显减少。">
+              <span class="avatar" aria-hidden="true">苏</span>
+              <span><span class="nm">苏同学</span><br><span class="ro">视觉传达 · 大二</span></span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="panel card" style="margin-top:22px">
+        <h3>留下你的选机问题</h3>
+        <p class="hint">评论会在本地暂时保存，刷新后清空，仅作交互演示。</p>
+        <div class="comment-box">
+          <textarea id="commentText" placeholder="例如：法学专业，主要写论文和看课件，预算七千左右该怎么选？" maxlength="200"></textarea>
+          <div class="row">
+            <span class="count"><span id="charCount">0</span>/200 字</span>
+            <button class="btn btn-primary" id="commentBtn">发布评论</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="sec" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">把学生macbook用成真正的学习工具</h2>
+        <p>从选型到配件，从教育优惠到日常维护，按自己的专业节奏来配置，一台机器足以撑起整个校园阶段的学习与创作。</p>
+        <a class="btn btn-primary" href="#models">回到机型对比</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>学生macbook</h4>
+        <p>面向在校学生的 MacBook 选购与使用参考站，覆盖机型对比、教育优惠、学习场景与配件建议，内容随校园节奏持续更新。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#models">机型对比</a></li>
+          <li><a href="#budget">教育优惠</a></li>
+          <li><a href="#scenes">学习场景</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容主题</h4>
+        <ul>
+          <li><a href="#news">校园资讯</a></li>
+          <li><a href="#gear">配件清单</a></li>
+          <li><a href="#interact">互动社区</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li>更新日期：2026/12/03</li>
+          <li>内容定位：校园数码参考</li>
+          <li>建议反馈：欢迎通过举报反馈提交</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 学生macbook 校园数码观察 · 内容仅供参考</span>
+      <span>本页为学生macbook选购指南，关键词：学生macbook、教育优惠、校园MacBook</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<!-- 弹窗 -->
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容</p>
+    <button class="btn btn-primary" id="modalOk">知道了</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "学生macbook",
+      "url": "https://www.xiaoyuan-macbook.example/",
+      "description": "为学生而写的MacBook选购与使用指南，涵盖机型对比、教育优惠、续航学习场景与配件搭配。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "学生macbook 校园数码观察",
+      "url": "https://www.xiaoyuan-macbook.example/",
+      "description": "面向在校学生的数码选购参考内容站点。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "学生macbook一般用几年比较合适？",
+          "acceptedAnswer": {"@type": "Answer", "text": "按四年本科学制规划最稳妥，正常使用与定期系统更新下可覆盖完整学习周期。"}
+        },
+        {
+          "@type": "Question",
+          "name": "预算有限，优先加内存还是加存储？",
+          "acceptedAnswer": {"@type": "Answer", "text": "优先内存，内存后期无法升级，存储可通过移动固态硬盘与云盘扩展。"}
+        },
+        {
+          "@type": "Question",
+          "name": "教育优惠需要准备哪些材料？",
+          "acceptedAnswer": {"@type": "Answer", "text": "通常需要在校学生身份证明或录取通知，线上核验一般通过学信网信息。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && navLinks.classList.contains('open')){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var lastFocus = null;
+  function openModal(title, text){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    if(lastFocus){ lastFocus.focus(); }
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask){ closeModal(); } });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')){ closeModal(); }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLike = 128;
+  likeBtn.addEventListener('click', function(){
+    var liked = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? baseLike + 1 : baseLike;
+    showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var saved = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本篇';
+    showToast(saved ? '已加入收藏，可在本地记录中查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done();
+      }catch(err){
+        showToast('当前浏览器不支持自动复制');
+      }
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    openModal('分享学生macbook指南', '把这份选购清单分享给同寝室正在纠结配置的同学：先定专业方向，再定内存与存储，最后核对教育优惠资格，避免开学季冲动下单。');
+  });
+
+  /* 投稿入口 */
+  document.getElementById('toastBtn').addEventListener('click', function(){
+    openModal('投稿入口', '欢迎分享你的学生macbook使用体验：选型理由、专业软件兼容情况、续航实测或宿舍桌面改造心得。投稿请准备 300 字以上正文与两张配图，审核后将展示在校园资讯栏目。');
+  });
+
+  /* 举报反馈 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('举报反馈', '如发现内容与事实不符、参数信息过期或存在误导性描述，请记录页面中的具体段落与时间，提交后我们会在三个工作日内核对更新。');
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      } else {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 场景筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var scenes = document.querySelectorAll('.scene');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      scenes.forEach(function(s){
+        var show = (f === 'all' || s.getAttribute('data-cat') === f);
+        s.hidden = !show;
+      });
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var searchResult = document.getElementById('searchResult');
+  var searchIndex = [
+    {kw:['续航','电池','省电'], target:'#models', tip:'机型对比：13 英寸轻薄款续航最能覆盖全天课程。'},
+    {kw:['剪辑','视频','后期','影像'], target:'#scenes', tip:'学习场景：短视频与毕业影像更适合 14 或 16 英寸。'},
+    {kw:['内存','配置','16gb','8gb'], target:'#faq', tip:'常见问答：预算有限时优先加内存，存储可外接扩展。'},
+    {kw:['教育优惠','学生价','开学'], target:'#budget', tip:'教育优惠：提前确认资格，开学季留意配件赠送。'},
+    {kw:['配件','扩展坞','支架'], target:'#gear', tip:'配件清单：扩展坞、移动固态、内胆包与便携支架。'},
+    {kw:['编程','代码','开发','虚拟机'], target:'#scenes', tip:'学习场景：编程实训建议内存上探，注意专业软件兼容。'}
+  ];
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      searchResult.textContent = '请输入关键词后再搜索。';
+      searchResult.classList.add('empty');
+      return;
+    }
+    var hit = null;
+    for(var i=0;i<searchIndex.length;i++){
+      var item = searchIndex[i];
+      for(var j=0;j<item.kw.length;j++){
+        if(item.kw[j].indexOf(q) !== -1 || q.indexOf(item.kw[j]) !== -1){
+          hit = item; break;
+        }
+      }
+      if(hit) break;
+    }
+    if(hit){
+      searchResult.classList.remove('empty');
+      searchResult.innerHTML = hit.tip + ' <a href="' + hit.target + '">前往查看 →</a>';
+    } else {
+      searchResult.classList.add('empty');
+      searchResult.textContent = '暂未找到匹配内容，可尝试「续航」「剪辑」「内存」「教育优惠」等词。';
+    }
+  }
+  searchForm.addEventListener('submit', function(e){ e.preventDefault(); doSearch(); });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ searchResult.textContent=''; searchResult.classList.remove('empty'); }
+  });
+
+  /* 作者弹窗 */
+  var authorList = document.getElementById('authorList');
+  authorList.addEventListener('click', function(e){
+    var li = e.target.closest('li');
+    if(!li) return;
+    openModal(li.getAttribute('data-name') + ' · ' + li.getAttribute('data-role'), li.getAttribute('data-tip'));
+  });
+
+  /* 评论 */
+  var commentText = document.getElementById('commentText');
+  var charCount = document.getElementById('charCount');
+  var commentBtn = document.getElementById('commentBtn');
+  commentText.addEventListener('input', function(){
+    charCount.textContent = commentText.value.length;
+  });
+  commentBtn.addEventListener('click', function(){
+    var v = commentText.value.trim();
+    if(v.length < 5){
+      showToast('请至少输入 5 个字再发布');
+      commentText.focus();
+      return;
+    }
+    commentText.value = '';
+    charCount.textContent = '0';
+    showToast('评论已提交，感谢你的分享');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+        </html>
